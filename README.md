@@ -1,4 +1,4 @@
-# Java mini-projects
+# (Project) Java Mini Applications
 
 A small collection of Java application exercises, currently containing employee-management and banking examples.
 
